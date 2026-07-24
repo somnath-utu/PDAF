@@ -1,0 +1,1 @@
+This directory has scripts that used in loci based selection analysis using Relate-CLUES2
